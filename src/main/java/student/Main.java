@@ -1,5 +1,5 @@
-package systementor;
-import systementor.ui.ConsoleMenu;
+package student;
+import student.ui.ConsoleMenu;
 
 public class Main {
     public static void main(String[] args) {

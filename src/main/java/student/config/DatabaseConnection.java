@@ -1,4 +1,4 @@
-package systementor.config;
+package student.config;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
